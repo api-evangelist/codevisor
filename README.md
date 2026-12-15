@@ -64,5 +64,44 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Codevisor is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.codevisor.dev
+Codevisor provides a platform that runs a crew of coding agents, enabling developers to execute multiple AI models such as Claude, CodeX, Pi, and over 30 others simultaneously. The service offers native macOS, iOS, and Linux applications, a server for x86-64 and arm64, and integrates with tools like Gmail via plugins. Features include automatic token rotation, context window management, usage limits, and cross‑device synchronization. Codevisor aims to simplify AI‑assisted development workflows for individuals and teams, delivering a unified environment for coding agents across desktops and mobile devices.
+
+**Areas:** Company
+
+## Codevisor on APIs.io
+
+Everything profiled for Codevisor is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/codevisor/](https://apis.io/providers/codevisor/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- Codevisor Server API — Experimental public API for projects, coding-agent sessions, extensions, files, events, and terminals on a Codevisor server.
+
+_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.codevisor.dev)
+- [Documentation](https://www.codevisor.dev/docs)
+- [Getting started](https://www.codevisor.dev/docs/quickstart)
+- [API reference](https://www.codevisor.dev/docs/api-reference)
+- [Support](https://www.codevisor.dev/support)
+- [Terms of service](https://www.codevisor.dev/terms)
+- [Privacy policy](https://www.codevisor.dev/privacy)
+
+## API Evangelist rating
+
+Not yet rated. See [apis.io/providers/codevisor/](https://apis.io/providers/codevisor/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Codevisor: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/codevisor/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
