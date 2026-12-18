@@ -66,17 +66,50 @@
 
 Codevisor provides a platform that runs a crew of coding agents, enabling developers to execute multiple AI models such as Claude, CodeX, Pi, and over 30 others simultaneously. The service offers native macOS, iOS, and Linux applications, a server for x86-64 and arm64, and integrates with tools like Gmail via plugins. Features include automatic token rotation, context window management, usage limits, and cross‑device synchronization. Codevisor aims to simplify AI‑assisted development workflows for individuals and teams, delivering a unified environment for coding agents across desktops and mobile devices.
 
-**Areas:** Company
+**Areas:** AI · Coding · Platform · DeveloperTools · Automation
 
 ## Codevisor on APIs.io
 
 Everything profiled for Codevisor is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/codevisor/](https://apis.io/providers/codevisor/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
-- Codevisor Server API — Experimental public API for projects, coding-agent sessions, extensions, files, events, and terminals on a Codevisor server.
+- [Codevisor Server API](https://apis.io/apis/codevisor/codevisor-server-api/) — Experimental public API for projects, coding-agent sessions, extensions, files, events, and terminals on a Codevisor server.
+- [Codevisor API](https://apis.io/apis/codevisor/codevisor-api/) — Codevisor API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-18); not the provider's own document.
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1BotsResponse](https://apis.io/schemas/codevisor/codevisor-get-v1-bots-response/)
+- [GetV1HealthResponse](https://apis.io/schemas/codevisor/codevisor-get-v1-health-response/)
+- [GetV1InfoResponse](https://apis.io/schemas/codevisor/codevisor-get-v1-info-response/)
+- [GetV1McpsResponse](https://apis.io/schemas/codevisor/codevisor-get-v1-mcps-response/)
+- [PostV1BotsRequest](https://apis.io/schemas/codevisor/codevisor-post-v1-bots-request/)
+- [PostV1BotsResponse](https://apis.io/schemas/codevisor/codevisor-post-v1-bots-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Codevisor Context](https://apis.io/jsonld/codevisor/codevisor-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Codevisor API Rules](https://apis.io/rules/codevisor/codevisor-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Codevisor Authentication](https://apis.io/security/codevisor/codevisor-authentication/)
+- [Codevisor Domain Security](https://apis.io/security/codevisor/codevisor-domain-security/)
 
 ## Where to find this API
 
@@ -92,7 +125,57 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/codevisor/](https://apis.io/providers/codevisor/).
+**Kin Score 43.7** — developing · rubric 0.42.1 · scored 2026-12-18
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 60.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 44.2 |
+| Access clarity | 17.0 |
+
+**Agent readiness 33.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 18.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/codevisor/](https://apis.io/providers/codevisor/).
 
 ## How this profile is made
 
